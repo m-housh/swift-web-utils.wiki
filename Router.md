@@ -161,6 +161,36 @@ public func pathParam<B>(_ param: PartialIso<String, B>) -> Router<B>
 
   - param: The partial isomorphism used to parse the path component.
 
+### `` `case`(_:chainingTo:) ``
+
+Embeds a router in an enum case.
+
+``` swift
+public static func `case`<B>(_ casePath: CasePath<A, B>, chainingTo router: Router<B>) -> Router 
+```
+
+This is helpful when you have an enum case that really only is a container for a router that does the actual routing.
+
+#### Parameters
+
+  - casePath: The enum case to embed the router in.
+  - router: The router that handles the routes.
+
+### `` `case`(_:chainingTo:) ``
+
+Embeds a router in an enum case.
+
+``` swift
+public static func `case`<B>(_ casePath: CasePath<A, B>, chainingTo router: @escaping () -> Router<B>) -> Router 
+```
+
+This is helpful when you have an enum case that really only is a container for a router that does the actual routing.
+
+#### Parameters
+
+  - casePath: The enum case to embed the router in.
+  - router: The router that handles the routes.
+
 ### `` `case`(_:) ``
 
 Embeds the parsed parameters / body into an enum case, based on it's case path.
