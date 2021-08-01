@@ -27,3 +27,9 @@ Return an `EitherIO` from a closure that can throw errors.
 ``` swift
 public static func catching(_ work: @escaping () throws -> Void) -> EitherIO 
 ```
+
+### `unwrap(errorMessage:)`
+
+``` swift
+public func unwrap<B>(errorMessage: String) -> EitherIO<Error, B> where A == B? 
+```
