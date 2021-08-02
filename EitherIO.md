@@ -33,3 +33,21 @@ public static func catching(_ work: @escaping () throws -> Void) -> EitherIO
 ``` swift
 public func unwrap<B>(errorMessage: String) -> EitherIO<Error, B> where A == B? 
 ```
+
+### `respondJson(on:testing:)`
+
+``` swift
+public func respondJson<B>(
+    on connection: Conn<StatusLineOpen, B>,
+    testing: Bool = false
+  ) -> IO<Conn<ResponseEnded, Data>> 
+```
+
+### `respondJson(on:testing:)`
+
+``` swift
+public func respondJson<B>(
+    on connection: Conn<StatusLineOpen, B>,
+    testing: Bool = false
+  ) -> IO<Conn<ResponseEnded, Data>> 
+```

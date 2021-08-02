@@ -1,4 +1,11 @@
 <details>
+<summary>Global Functions</summary>
+
+  - [respondJson(testing:)](./respondJson\(testing_\))
+
+</details>
+
+<details>
 <summary>Extensions</summary>
 
   - [EitherIO](./EitherIO)

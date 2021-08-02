@@ -1,3 +1,9 @@
+# Global Functions
+
+  - [respondJson(testing:​)](./respondJson\(testing_\)):
+    Sends / encodes json data as the response type from incoming requests, finalizing the response.
+  - [respondJson(testing:​)](./respondJson\(testing_\))
+
 # Extensions
 
   - [EitherIO](./EitherIO)
