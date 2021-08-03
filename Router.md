@@ -181,9 +181,7 @@ This is helpful when you have an enum case that really only is a container for a
 Embeds a router in an enum case.
 
 ``` swift
-public static func `case`<B>(
-    _ casePath: CasePath<A, B>, chainingTo router: @escaping () -> Router<B>
-  ) -> Router 
+public static func `case`<B>(_ casePath: CasePath<A, B>, chainingTo router: @escaping () -> Router<B>) -> Router 
 ```
 
 This is helpful when you have an enum case that really only is a container for a router that does the actual routing.
